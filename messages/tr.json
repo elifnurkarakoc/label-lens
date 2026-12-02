@@ -1,0 +1,419 @@
+{
+  "Brand": {
+    "name": "Label Lens",
+    "tagline": "İçerik Dedektifi",
+    "slogan": "Etiketleri kendi dikkat listene göre oku.",
+    "homeLink": "Label Lens ana sayfa"
+  },
+  "Common": {
+    "skipToContent": "İçeriğe geç",
+    "loading": "Yükleniyor…",
+    "close": "Kapat",
+    "back": "Geri",
+    "cancel": "Vazgeç",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "or": "veya",
+    "barcode": "Barkod",
+    "externalLink": "(yeni sekmede açılır)"
+  },
+  "Nav": {
+    "primary": "Ana menü",
+    "home": "Ana sayfa",
+    "scan": "Tara",
+    "readLabel": "Etiket oku",
+    "guide": "Rehber",
+    "myList": "Listem",
+    "about": "Hakkında"
+  },
+  "LanguageSwitcher": {
+    "label": "Dil",
+    "switchTo": "Türkçe sürüme geç",
+    "tr": "TR",
+    "en": "EN",
+    "trName": "Türkçe",
+    "enName": "English"
+  },
+  "Theme": {
+    "label": "Tema",
+    "system": "Sistem teması",
+    "light": "Açık tema",
+    "dark": "Koyu tema",
+    "toggle": "Temayı değiştir (şu an: {current})"
+  },
+  "Footer": {
+    "privacy": "Hesap yok, takip yok. Listen ve geçmişin yalnızca bu cihazda saklanır.",
+    "attribution": "Ürün verileri Open Food Facts, Open Beauty Facts ve Open Products Facts katılımcılarına aittir ve ODbL lisansıyla sunulur.",
+    "disclaimer": "Tıbbi tavsiye değildir.",
+    "aboutLink": "Veri kaynakları ve gizlilik"
+  },
+  "Categories": {
+    "food": "Gıda",
+    "beauty": "Kozmetik",
+    "household": "Temizlik",
+    "clothing": "Kıyafet"
+  },
+  "Severity": {
+    "avoid": "Kaçın",
+    "caution": "Dikkat"
+  },
+  "Home": {
+    "title": "Ürün etiketlerini kendi dikkat listene göre tara",
+    "intro": "Label Lens; gıda, kozmetik, temizlik ürünleri ve kıyafetlerin içindekiler listesini senin belirlediğin maddelere göre kontrol eder. Barkodu okut ya da etiketi fotoğrafla; listendeki maddeler varsa saniyeler içinde gör.",
+    "scanCta": "Barkod tara",
+    "readLabelCta": "Etiket oku",
+    "actionsLabel": "Hızlı işlemler",
+    "manualTitle": "Barkodu elle gir",
+    "howTitle": "Nasıl çalışır?",
+    "stepListTitle": "Listeni oluştur",
+    "stepListBody": "Gluten, laktoz, paraben, sentetik lif gibi hazır şablonlardan seç ya da kendi maddelerini ekle.",
+    "stepScanTitle": "Barkodu okut veya etiketi fotoğrafla",
+    "stepScanBody": "Barkodlu ürünler açık veri tabanlarından gelir. Kıyafet ve barkodsuz ürünlerde etiket metni okunur.",
+    "stepVerdictTitle": "Karar kartına bak",
+    "stepVerdictBody": "Listendeki maddeler içindekilerde vurgulanır; eser miktar uyarıları ayrıca gösterilir.",
+    "categoriesTitle": "Neleri tarayabilirsin?",
+    "categoryFood": "Gıda: içindekiler, alerjenler, katkı maddeleri (E-kodları).",
+    "categoryBeauty": "Kozmetik: INCI listesindeki paraben, ftalat, parfüm gibi maddeler.",
+    "categoryHousehold": "Temizlik: deterjan ve temizlik ürünlerindeki koku ve koruyucular.",
+    "categoryClothing": "Kıyafet: yıkama etiketindeki lif oranları ve kumaş işlemleri.",
+    "guidesTitle": "Rehberler",
+    "guidesIntro": "Maddelerin etiketlerde hangi adlarla geçtiğini öğren.",
+    "allGuides": "Tüm rehberler",
+    "privacyTitle": "Hesap yok, verilerin cihazında",
+    "privacyBody": "Kayıt olmana gerek yok. Dikkat listen ve geçmişin yalnızca tarayıcında saklanır; sunucuya gönderilmez."
+  },
+  "BarcodeForm": {
+    "label": "Barkod numarası",
+    "placeholder": "ör. 8690504020011",
+    "hint": "EAN-13, EAN-8 veya UPC-A",
+    "submit": "Ara",
+    "invalid": "Bu barkod geçerli görünmüyor. Rakamları ve kontrol hanesini kontrol et."
+  },
+  "History": {
+    "title": "Son bakılanlar",
+    "empty": "Henüz bir ürün ya da etiket incelemedin.",
+    "clear": "Geçmişi temizle",
+    "labelEntry": "Etiket analizi",
+    "clothingEntry": "Kıyafet etiketi",
+    "unnamed": "İsimsiz ürün",
+    "listLabel": "Son bakılan ürün ve etiketler"
+  },
+  "Verdict": {
+    "regionLabel": "Liste kontrol sonucu",
+    "loading": "Listen kontrol ediliyor…",
+    "title": {
+      "avoid": "Kaçın",
+      "caution": "Dikkat",
+      "no-match": "Listende eşleşme yok",
+      "unknown": "Bilinmiyor",
+      "empty-list": "Listeni oluştur"
+    },
+    "summary": "Listende {count, plural, one {# eşleşme} other {# eşleşme}} var: {terms}",
+    "noMatchDetail": "Bu kategorideki {count, plural, one {# etkin madde} other {# etkin madde}} içerikte bulunmadı.",
+    "noMatchCaveat": "Veriler topluluk kaynaklıdır; ambalajdaki etiketi de kontrol et.",
+    "unknownDetail": "Bu ürünün içerik bilgisi yok. Etiketi fotoğraflayıp listene göre kontrol edebilirsin.",
+    "emptyListDetail": "Bu kategori için etkin bir maddenin yok. Neyi kontrol etmek istediğini seç.",
+    "emptyListCta": "Listemi oluştur",
+    "editList": "Listemi düzenle",
+    "photographCta": "Etiketi fotoğrafla",
+    "traces": "eser miktarda içerebilir",
+    "viaTag": "veri tabanı etiketi",
+    "matchesTitle": "Eşleşen maddeler",
+    "clothingNote": "Kıyafet etiketleri kimyasal işlemleri (kaplama, apre, boya) göstermez; sonuç yalnızca etikette yazanlara dayanır."
+  },
+  "Highlight": {
+    "avoid": "kaçın eşleşmesi",
+    "caution": "dikkat eşleşmesi",
+    "legend": "Vurgular: kırmızı alt çizgi kaçın, amber alt çizgi dikkat."
+  },
+  "Product": {
+    "breadcrumb": "Ürün",
+    "unnamed": "İsimsiz ürün",
+    "imageAlt": "{name} ön yüz görseli",
+    "noImage": "Görsel yok",
+    "barcodeLabel": "Barkod",
+    "categoryLabel": "Kategori",
+    "brandLabel": "Marka",
+    "ingredientsTitle": "İçindekiler",
+    "noIngredients": "Bu ürün için içindekiler metni girilmemiş.",
+    "textLanguage": {
+      "tr": "Metin Türkçe.",
+      "en": "Metin İngilizce; Türkçe içerik bulunamadı.",
+      "original": "Metin ürünün kayıtlı dilinde gösteriliyor."
+    },
+    "allergensTitle": "Alerjenler",
+    "tracesTitle": "Eser miktarda içerebilir",
+    "additivesTitle": "Katkı maddeleri",
+    "noneListed": "Kayıtlı değil",
+    "processingTitle": "İşlenme ve besin değeri",
+    "novaLabel": "NOVA grubu",
+    "nova": {
+      "1": "İşlenmemiş veya az işlenmiş",
+      "2": "İşlenmiş mutfak malzemesi",
+      "3": "İşlenmiş gıda",
+      "4": "Ultra işlenmiş gıda"
+    },
+    "nutriScoreLabel": "Nutri-Score",
+    "sourceTitle": "Kaynak",
+    "sourceLink": "Bu ürünü {source} üzerinde gör",
+    "attribution": "Veriler {source} katılımcılarınca derlenir ve Açık Veritabanı Lisansı (ODbL) ile paylaşılır. Eksik veya hatalı olabilir.",
+    "improveLink": "Eksik bilgiyi {source} üzerinde tamamla",
+    "unknownTitle": "İçerik bilgisi eksik",
+    "unknownBody": "Bu ürün veri tabanında var ama içindekiler listesi ve etiketleri boş. Ambalajdaki içindekiler bölümünü fotoğraflayarak kontrol edebilirsin.",
+    "contextTitle": "Bu konuda daha fazlası",
+    "scanAnother": "Başka ürün tara"
+  },
+  "ProductNotFound": {
+    "invalidTitle": "Geçersiz barkod",
+    "invalidBody": "{barcode} geçerli bir EAN-13, EAN-8 veya UPC-A barkodu değil. Numarayı kontrol edip tekrar dene.",
+    "notFoundTitle": "Ürün bulunamadı",
+    "notFoundBody": "{barcode} barkodlu ürün Open Food Facts, Open Beauty Facts ve Open Products Facts'te kayıtlı değil.",
+    "photographCta": "Etiketi fotoğrafla",
+    "photographHint": "İçindekiler bölümünü fotoğraflayarak listene göre hemen kontrol edebilirsin.",
+    "contributeCta": "Ürünü Open Food Facts'e ekle",
+    "contributeHint": "Ürünü ekleyerek başkalarının da yararlanmasını sağlayabilirsin."
+  },
+  "NotFound": {
+    "title": "Sayfa bulunamadı",
+    "body": "Aradığın sayfa taşınmış ya da hiç var olmamış olabilir.",
+    "home": "Ana sayfaya dön"
+  },
+  "Errors": {
+    "unavailableTitle": "Şu an ulaşılamıyor",
+    "unavailableBody": "Ürün veri tabanına şu an ulaşamıyoruz. Biraz sonra tekrar dene.",
+    "retry": "Tekrar dene",
+    "offlineTitle": "Çevrimdışısın",
+    "offlineBody": "İnternet bağlantısı yok. Bağlantı geldiğinde ürün bilgileri yeniden yüklenecek."
+  },
+  "Scan": {
+    "title": "Barkod tara",
+    "instructions": "Barkodu çerçevenin içine hizala.",
+    "starting": "Kamera açılıyor…",
+    "torchOn": "Feneri aç",
+    "torchOff": "Feneri kapat",
+    "permissionDenied": "Kamera izni verilmedi. Tarayıcı ayarlarından izin verebilir ya da barkodu elle girebilirsin.",
+    "noCamera": "Bu cihazda kullanılabilir bir kamera bulunamadı.",
+    "insecureContext": "Kamera yalnızca HTTPS bağlantısında çalışır.",
+    "genericError": "Kamera başlatılamadı. Barkodu elle girebilirsin.",
+    "detected": "Barkod okundu: {barcode}",
+    "invalidDetected": "Okunan kod geçerli bir ürün barkodu değil, tekrar dene.",
+    "manualTitle": "Barkodu elle gir",
+    "close": "Taramayı kapat",
+    "viewfinder": "Kamera görüntüsü"
+  },
+  "ReadLabel": {
+    "title": "Etiket oku",
+    "intro": "Etiketi fotoğrafla ya da metni yapıştır; listene göre kontrol edelim. Fotoğraf cihazında işlenir, hiçbir yere yüklenmez.",
+    "modeLabel": "Etiket türü",
+    "modeIngredients": "Ürün içindekiler etiketi",
+    "modeIngredientsHint": "Gıda, kozmetik ve temizlik ürünleri",
+    "modeClothing": "Kıyafet etiketi",
+    "modeClothingHint": "Lif oranları ve kumaş işlemleri",
+    "categoryLabel": "Ürün kategorisi",
+    "takePhoto": "Fotoğraf çek",
+    "uploadPhoto": "Fotoğraf yükle",
+    "photoTip": "Metni düz, iyi ışıkta ve yakından çek.",
+    "ocrLoading": "Metin tanıma hazırlanıyor…",
+    "ocrProgress": "Metin okunuyor… %{percent}",
+    "ocrError": "Metin okunamadı. Daha net bir fotoğraf dene ya da metni elle yaz.",
+    "ocrEmpty": "Fotoğrafta okunabilir metin bulunamadı.",
+    "textLabel": "Etiket metni",
+    "textHint": "Okunan metni kontrol et, gerekirse düzelt.",
+    "textPlaceholder": "İçindekiler: buğday unu, şeker, …",
+    "clothingPlaceholder": "%95 pamuk, %5 elastan",
+    "flexibleLabel": "Esnek eşleşme",
+    "flexibleHint": "OCR'ın bozduğu harfleri tolere eder (ş/s, ğ/g, ü/u…). Yanlış eşleşmeler artabilir.",
+    "analyze": "Kontrol et",
+    "clear": "Temizle",
+    "resultTitle": "Sonuç",
+    "fibersTitle": "Lif içeriği",
+    "noFibers": "Metinde yüzdeli lif bilgisi bulunamadı.",
+    "fiberTotal": "Toplam: %{total}",
+    "fiberTotalWarning": "Etiket eksik okunmuş olabilir, metni kontrol et (toplam %{total}).",
+    "certificationsTitle": "Sertifikalar",
+    "certificationsNote": "Sertifikalar bilgi amaçlıdır, eşleşme olarak sayılmaz.",
+    "analyzedTextTitle": "İncelenen metin",
+    "fiberPercent": "%{percent}"
+  },
+  "Fibers": {
+    "cotton": "Pamuk",
+    "polyester": "Polyester",
+    "elastane": "Elastan",
+    "polyamide": "Poliamid (naylon)",
+    "acrylic": "Akrilik",
+    "viscose": "Viskon",
+    "modal": "Modal",
+    "lyocell": "Lyocell (Tencel)",
+    "wool": "Yün",
+    "linen": "Keten",
+    "silk": "İpek",
+    "cashmere": "Kaşmir",
+    "polypropylene": "Polipropilen",
+    "other": "Diğer lifler"
+  },
+  "Certifications": {
+    "oeko-tex": "OEKO-TEX",
+    "gots": "GOTS",
+    "organic": "Organik"
+  },
+  "MyList": {
+    "title": "Dikkat listem",
+    "intro": "Kontrol etmek istediğin maddeleri seç. Liste yalnızca bu cihazda saklanır.",
+    "activeCount": "{count, plural, =0 {Etkin madde yok} one {# madde etkin} other {# madde etkin}}",
+    "presetsTitle": "Hazır şablonlar",
+    "enabled": "Etkin",
+    "toggleItem": "{label} maddesini kontrol et",
+    "severityLabel": "Önem",
+    "termsLabel": "Aranan adlar",
+    "termsCount": "{count, plural, one {# ad} other {# ad}}",
+    "showTerms": "Adları göster ve düzenle",
+    "removeTerm": "{term} adını kaldır",
+    "addTermLabel": "Yeni ad ekle",
+    "addTermPlaceholder": "ör. kepek",
+    "addTerm": "Ekle",
+    "noTerms": "Henüz ad eklenmedi.",
+    "readGuide": "Rehberi oku",
+    "customTitle": "Kendi maddelerim",
+    "customIntro": "Listede olmayan bir madde ekle. Eş anlamlıları virgülle ayır; Türkçe ve İngilizce adları birlikte yazmanı öneririz.",
+    "customLabel": "Madde adı",
+    "customLabelPlaceholder": "ör. Yer fıstığı",
+    "customTerms": "Aranacak adlar",
+    "customTermsPlaceholder": "yer fıstığı, fıstık, peanut",
+    "customCategories": "Hangi ürünlerde aransın?",
+    "customSeverity": "Önem",
+    "customAdd": "Maddeyi ekle",
+    "customDelete": "{label} maddesini sil",
+    "customEmpty": "Henüz kendi maddeni eklemedin.",
+    "customInvalid": "Madde adı, en az bir aranacak ad ve bir kategori gerekli.",
+    "ecodeTitle": "E-kodu ekle",
+    "ecodeHint": "E 621, e621 veya E-621 biçimleri kabul edilir.",
+    "ecodeLabel": "E-kodu",
+    "ecodeAdd": "E-kodunu ekle",
+    "ecodeInvalid": "Geçerli bir E-kodu gir (ör. E621).",
+    "ecodeAdded": "{code} listene eklendi.",
+    "ecodeExists": "{code} zaten listende.",
+    "ecodeList": "Eklediğin E-kodları",
+    "backupTitle": "Yedekle ve taşı",
+    "backupIntro": "Listeni JSON dosyası olarak indir, başka bir cihazda geri yükle.",
+    "export": "JSON olarak dışa aktar",
+    "import": "JSON dosyasından içe aktar",
+    "importSuccess": "Liste içe aktarıldı.",
+    "importError": "Dosya okunamadı ya da Label Lens listesi değil."
+  },
+  "Presets": {
+    "gluten": {
+      "label": "Gluten",
+      "note": "Buğday, arpa, çavdar, yulaf ve bunlardan yapılan malt, irmik, bulgur gibi malzemeler."
+    },
+    "high-iodine": {
+      "label": "Yüksek iyot",
+      "note": "Deniz yosunu türleri ve iyotlu tuz."
+    },
+    "soy": {
+      "label": "Soya",
+      "note": "Soya fasulyesi, soya lesitini ve soya türevleri."
+    },
+    "lactose": {
+      "label": "Laktoz / süt",
+      "note": "Süt, süt tozu, peynir altı suyu ve laktoz."
+    },
+    "additives-custom": {
+      "label": "Seçtiğim katkı maddeleri",
+      "note": "Aşağıdan eklediğin E-kodları."
+    },
+    "paraben": {
+      "label": "Parabenler",
+      "note": "Kozmetik ve temizlik ürünlerinde kullanılan koruyucu grubu."
+    },
+    "phthalate": {
+      "label": "Ftalatlar",
+      "note": "Plastikleştirici ve koku taşıyıcı olarak kullanılan madde grubu."
+    },
+    "triclosan": {
+      "label": "Triklosan",
+      "note": "Triklosan ve triklokarban."
+    },
+    "fragrance": {
+      "label": "Parfüm / koku",
+      "note": "Parfüm, koku ve aroma olarak geçen bileşenler."
+    },
+    "synthetic-fibers": {
+      "label": "Sentetik lifler",
+      "note": "Polyester, poliamid, akrilik, elastan gibi lifler."
+    },
+    "wool": {
+      "label": "Yün",
+      "note": "Yün, merinos, kaşmir ve tiftik."
+    },
+    "treated-fabric": {
+      "label": "İşlem görmüş kumaş",
+      "note": "Su itici, leke tutmaz, ütü gerektirmez gibi ifadeler."
+    }
+  },
+  "Guide": {
+    "title": "Rehber",
+    "intro": "Dikkat listendeki maddelerin etiketlerde hangi adlarla geçtiğini ve hangi ürünlerde karşına çıkabileceğini anlatan kısa rehberler.",
+    "updated": "Güncelleme: {date}",
+    "readMore": "Rehberi oku",
+    "addToList": "Bu maddeyi listeme ekle",
+    "inList": "Listende etkin",
+    "manageList": "Listemi yönet",
+    "disclaimer": "Bu rehber bilgilendirme amaçlıdır ve tıbbi tavsiye değildir. Neyi listene ekleyeceğini doktorunla birlikte belirle. Etiket bilgileri üreticiye ve ülkeye göre değişebilir.",
+    "relatedTitle": "Diğer rehberler"
+  },
+  "About": {
+    "title": "Hakkında",
+    "intro": "Label Lens, ürün etiketlerini senin belirlediğin bir dikkat listesine göre okuyan, ücretsiz ve hesap gerektirmeyen bir web uygulamasıdır.",
+    "sourcesTitle": "Veri kaynakları",
+    "sourcesBody": "Barkodlu ürün bilgileri topluluk tarafından derlenen açık veri tabanlarından gelir:",
+    "sourceFood": "Open Food Facts: gıda ürünleri",
+    "sourceBeauty": "Open Beauty Facts: kozmetik ürünleri",
+    "sourceProducts": "Open Products Facts: temizlik ve diğer ürünler",
+    "licenseTitle": "Lisans",
+    "licenseBody": "Veri tabanları Açık Veritabanı Lisansı (ODbL), tekil içerikler Veritabanı İçerik Lisansı ile sunulur. Görseller Creative Commons Atıf-Benzer Paylaşım lisansındadır. Bu uygulama verileri değiştirmeden gösterir ve her ürün sayfasında kaynağa bağlantı verir.",
+    "privacyTitle": "Gizlilik",
+    "privacyBody": "Hesap yok, kayıt yok, reklam ya da takip çerezi yok. Dikkat listen ve geçmişin yalnızca tarayıcının yerel depolamasında (localStorage) tutulur. Etiket fotoğrafları cihazında işlenir, hiçbir sunucuya yüklenmez. Dil tercihin için yalnızca bir dil çerezi kullanılır.",
+    "disclaimerTitle": "Sorumluluk notu",
+    "disclaimerBody": "Bu uygulama tıbbi tavsiye vermez; listenizi doktorunuzla belirleyin. Veriler topluluk kaynaklıdır, eksik veya hatalı olabilir.",
+    "howTitle": "Eşleştirme nasıl çalışır?",
+    "howBody": "Listendeki her madde Türkçe ve İngilizce eş anlamlılarıyla aranır. Bir ad kelimenin başından eşleşmelidir; Türkçe ekler serbesttir (\"buğdayın\" buğday olarak sayılır), ancak \"maltodekstrin\" gibi istisnalar hariç tutulur. \"İçerebilir\" ya da \"may contain\" ifadesinden sonra gelen maddeler eser miktar olarak işaretlenir ve en fazla \"Dikkat\" seviyesinde gösterilir.",
+    "openSourceTitle": "Açık kaynak",
+    "openSourceBody": "Kaynak kodu herkese açıktır.",
+    "repositoryLink": "GitHub deposu",
+    "licenseLink": "Open Database License (ODbL) v1.0"
+  },
+  "Breadcrumbs": {
+    "label": "Konum",
+    "home": "Ana sayfa"
+  },
+  "Metadata": {
+    "siteDescription": "Gıda, kozmetik, temizlik ürünleri ve kıyafet etiketlerini kişisel dikkat listene göre tarayan ücretsiz uygulama. Hesap gerekmez.",
+    "homeTitle": "Label Lens: İçerik Dedektifi",
+    "homeDescription": "Barkodu okut ya da etiketi fotoğrafla; gluten, laktoz, paraben, sentetik lif gibi listendeki maddeleri saniyeler içinde gör. Hesap yok, verilerin cihazında.",
+    "productTitle": "{name} ({brand}) içindekiler ve katkı maddeleri",
+    "productTitleNoBrand": "{name} içindekiler ve katkı maddeleri",
+    "productDescriptionFallback": "{name} ürününün içindekiler listesi, alerjenleri ve katkı maddeleri. Kendi dikkat listene göre kontrol et.",
+    "productDescriptionPrefix": "İçindekiler: {text}",
+    "productNotFoundTitle": "Ürün bulunamadı",
+    "guideTitle": "Etiket okuma rehberi",
+    "guideDescription": "Gluten, soya, iyot, paraben, E-kodları ve kıyafet etiketleri: maddelerin etiketlerde hangi adlarla geçtiğini öğren.",
+    "aboutTitle": "Hakkında, veri kaynakları ve gizlilik",
+    "aboutDescription": "Label Lens'in veri kaynakları, ODbL lisans atfı, gizlilik yaklaşımı ve sorumluluk notu.",
+    "scanTitle": "Barkod tara",
+    "scanDescription": "Ürün barkodunu kamerayla okut.",
+    "readLabelTitle": "Etiket oku",
+    "readLabelDescription": "Etiketi fotoğrafla, metni listene göre kontrol et.",
+    "myListTitle": "Dikkat listem",
+    "myListDescription": "Kontrol edilecek maddeleri yönet.",
+    "notFoundTitle": "Sayfa bulunamadı"
+  },
+  "Manifest": {
+    "name": "Label Lens: İçerik Dedektifi",
+    "shortName": "Label Lens",
+    "description": "Ürün etiketlerini kişisel dikkat listene göre tara."
+  },
+  "Og": {
+    "productKicker": "İçindekiler",
+    "guideKicker": "Rehber"
+  }
+}

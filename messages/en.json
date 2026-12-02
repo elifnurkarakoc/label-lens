@@ -1,0 +1,419 @@
+{
+  "Brand": {
+    "name": "Label Lens",
+    "tagline": "Ingredient Detective",
+    "slogan": "Read labels against your own watch list.",
+    "homeLink": "Label Lens home"
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "loading": "Loading…",
+    "close": "Close",
+    "back": "Back",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "or": "or",
+    "barcode": "Barcode",
+    "externalLink": "(opens in a new tab)"
+  },
+  "Nav": {
+    "primary": "Main menu",
+    "home": "Home",
+    "scan": "Scan",
+    "readLabel": "Read label",
+    "guide": "Guide",
+    "myList": "My list",
+    "about": "About"
+  },
+  "LanguageSwitcher": {
+    "label": "Language",
+    "switchTo": "Switch to English",
+    "tr": "TR",
+    "en": "EN",
+    "trName": "Türkçe",
+    "enName": "English"
+  },
+  "Theme": {
+    "label": "Theme",
+    "system": "System theme",
+    "light": "Light theme",
+    "dark": "Dark theme",
+    "toggle": "Change theme (current: {current})"
+  },
+  "Footer": {
+    "privacy": "No account, no tracking. Your list and history stay on this device.",
+    "attribution": "Product data belongs to the contributors of Open Food Facts, Open Beauty Facts and Open Products Facts and is available under the ODbL.",
+    "disclaimer": "Not medical advice.",
+    "aboutLink": "Data sources and privacy"
+  },
+  "Categories": {
+    "food": "Food",
+    "beauty": "Cosmetics",
+    "household": "Household",
+    "clothing": "Clothing"
+  },
+  "Severity": {
+    "avoid": "Avoid",
+    "caution": "Caution"
+  },
+  "Home": {
+    "title": "Scan product labels against your personal watch list",
+    "intro": "Label Lens checks the ingredient lists of food, cosmetics, household products and clothing against the substances you choose. Scan a barcode or photograph a label and see within seconds whether anything on your list is in it.",
+    "scanCta": "Scan barcode",
+    "readLabelCta": "Read label",
+    "actionsLabel": "Quick actions",
+    "manualTitle": "Enter a barcode",
+    "howTitle": "How it works",
+    "stepListTitle": "Build your list",
+    "stepListBody": "Pick from ready-made presets such as gluten, lactose, parabens or synthetic fibres, or add your own items.",
+    "stepScanTitle": "Scan a barcode or photograph a label",
+    "stepScanBody": "Barcoded products come from open databases. For clothing and unbarcoded items, the label text is read on your device.",
+    "stepVerdictTitle": "Check the verdict card",
+    "stepVerdictBody": "Items from your list are highlighted in the ingredients; trace warnings are shown separately.",
+    "categoriesTitle": "What can you scan?",
+    "categoryFood": "Food: ingredients, allergens and additives (E-numbers).",
+    "categoryBeauty": "Cosmetics: parabens, phthalates, fragrance and more in INCI lists.",
+    "categoryHousehold": "Household: fragrance and preservatives in detergents and cleaners.",
+    "categoryClothing": "Clothing: fibre percentages and fabric treatments on care labels.",
+    "guidesTitle": "Guides",
+    "guidesIntro": "Learn which names ingredients go by on labels.",
+    "allGuides": "All guides",
+    "privacyTitle": "No account, your data stays on your device",
+    "privacyBody": "No sign-up needed. Your watch list and history are stored only in your browser and never sent to a server."
+  },
+  "BarcodeForm": {
+    "label": "Barcode number",
+    "placeholder": "e.g. 3017620422003",
+    "hint": "EAN-13, EAN-8 or UPC-A",
+    "submit": "Look up",
+    "invalid": "This barcode doesn't look valid. Check the digits and the check digit."
+  },
+  "History": {
+    "title": "Recently checked",
+    "empty": "You haven't checked any products or labels yet.",
+    "clear": "Clear history",
+    "labelEntry": "Label check",
+    "clothingEntry": "Clothing label",
+    "unnamed": "Unnamed product",
+    "listLabel": "Recently checked products and labels"
+  },
+  "Verdict": {
+    "regionLabel": "Watch list result",
+    "loading": "Checking your list…",
+    "title": {
+      "avoid": "Avoid",
+      "caution": "Caution",
+      "no-match": "No matches in your list",
+      "unknown": "Unknown",
+      "empty-list": "Set up your list"
+    },
+    "summary": "{count, plural, one {# match} other {# matches}} in your list: {terms}",
+    "noMatchDetail": "None of the {count, plural, one {# active item} other {# active items}} for this category were found.",
+    "noMatchCaveat": "Data is community-sourced; check the label on the pack too.",
+    "unknownDetail": "This product has no ingredient information. Photograph the label to check it against your list.",
+    "emptyListDetail": "You have no active items for this category. Choose what you want to check.",
+    "emptyListCta": "Set up my list",
+    "editList": "Edit my list",
+    "photographCta": "Photograph the label",
+    "traces": "may contain traces",
+    "viaTag": "database tag",
+    "matchesTitle": "Matching items",
+    "clothingNote": "Clothing labels don't show chemical treatments (coatings, finishes, dyes); this result relies only on what the label says."
+  },
+  "Highlight": {
+    "avoid": "avoid match",
+    "caution": "caution match",
+    "legend": "Highlights: red underline means avoid, amber underline means caution."
+  },
+  "Product": {
+    "breadcrumb": "Product",
+    "unnamed": "Unnamed product",
+    "imageAlt": "Front of pack image of {name}",
+    "noImage": "No image",
+    "barcodeLabel": "Barcode",
+    "categoryLabel": "Category",
+    "brandLabel": "Brand",
+    "ingredientsTitle": "Ingredients",
+    "noIngredients": "No ingredient list has been entered for this product.",
+    "textLanguage": {
+      "tr": "Text in Turkish; no English version was found.",
+      "en": "Text in English.",
+      "original": "Text shown in the product's recorded language."
+    },
+    "allergensTitle": "Allergens",
+    "tracesTitle": "May contain traces of",
+    "additivesTitle": "Additives",
+    "noneListed": "None listed",
+    "processingTitle": "Processing and nutrition",
+    "novaLabel": "NOVA group",
+    "nova": {
+      "1": "Unprocessed or minimally processed",
+      "2": "Processed culinary ingredient",
+      "3": "Processed food",
+      "4": "Ultra-processed food"
+    },
+    "nutriScoreLabel": "Nutri-Score",
+    "sourceTitle": "Source",
+    "sourceLink": "View this product on {source}",
+    "attribution": "Data is compiled by {source} contributors and shared under the Open Database License (ODbL). It may be incomplete or inaccurate.",
+    "improveLink": "Complete missing information on {source}",
+    "unknownTitle": "Ingredient information missing",
+    "unknownBody": "This product is in the database, but its ingredient list and tags are empty. Photograph the ingredients panel on the pack to check it.",
+    "contextTitle": "Learn more",
+    "scanAnother": "Scan another product"
+  },
+  "ProductNotFound": {
+    "invalidTitle": "Invalid barcode",
+    "invalidBody": "{barcode} is not a valid EAN-13, EAN-8 or UPC-A barcode. Check the number and try again.",
+    "notFoundTitle": "Product not found",
+    "notFoundBody": "The product with barcode {barcode} isn't listed on Open Food Facts, Open Beauty Facts or Open Products Facts.",
+    "photographCta": "Photograph the label",
+    "photographHint": "Photograph the ingredients panel to check it against your list right away.",
+    "contributeCta": "Add this product to Open Food Facts",
+    "contributeHint": "Adding the product helps everyone else who scans it."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for may have moved or never existed.",
+    "home": "Back to home"
+  },
+  "Errors": {
+    "unavailableTitle": "Temporarily unavailable",
+    "unavailableBody": "We can't reach the product database right now. Please try again in a moment.",
+    "retry": "Try again",
+    "offlineTitle": "You're offline",
+    "offlineBody": "There's no internet connection. Product information will load again once you're back online."
+  },
+  "Scan": {
+    "title": "Scan barcode",
+    "instructions": "Line the barcode up inside the frame.",
+    "starting": "Starting camera…",
+    "torchOn": "Turn on torch",
+    "torchOff": "Turn off torch",
+    "permissionDenied": "Camera access was denied. You can allow it in your browser settings or enter the barcode manually.",
+    "noCamera": "No usable camera was found on this device.",
+    "insecureContext": "The camera only works over a secure (HTTPS) connection.",
+    "genericError": "The camera couldn't be started. You can enter the barcode manually.",
+    "detected": "Barcode read: {barcode}",
+    "invalidDetected": "That code isn't a valid product barcode, try again.",
+    "manualTitle": "Enter the barcode manually",
+    "close": "Close scanner",
+    "viewfinder": "Camera view"
+  },
+  "ReadLabel": {
+    "title": "Read label",
+    "intro": "Photograph a label or paste its text and we'll check it against your list. Photos are processed on your device and never uploaded.",
+    "modeLabel": "Label type",
+    "modeIngredients": "Ingredients label",
+    "modeIngredientsHint": "Food, cosmetics and household products",
+    "modeClothing": "Clothing label",
+    "modeClothingHint": "Fibre content and fabric treatments",
+    "categoryLabel": "Product category",
+    "takePhoto": "Take photo",
+    "uploadPhoto": "Upload photo",
+    "photoTip": "Shoot the text flat, close up and in good light.",
+    "ocrLoading": "Preparing text recognition…",
+    "ocrProgress": "Reading text… {percent}%",
+    "ocrError": "The text couldn't be read. Try a sharper photo or type the text.",
+    "ocrEmpty": "No readable text was found in the photo.",
+    "textLabel": "Label text",
+    "textHint": "Check the recognised text and correct it if needed.",
+    "textPlaceholder": "Ingredients: wheat flour, sugar, …",
+    "clothingPlaceholder": "95% cotton, 5% elastane",
+    "flexibleLabel": "Flexible matching",
+    "flexibleHint": "Tolerates letters garbled by OCR (ş/s, ğ/g, ü/u…). May produce more false matches.",
+    "analyze": "Check",
+    "clear": "Clear",
+    "resultTitle": "Result",
+    "fibersTitle": "Fibre content",
+    "noFibers": "No fibre percentages were found in the text.",
+    "fiberTotal": "Total: {total}%",
+    "fiberTotalWarning": "The label may have been read incompletely, check the text (total {total}%).",
+    "certificationsTitle": "Certifications",
+    "certificationsNote": "Certifications are shown for information and don't count as matches.",
+    "analyzedTextTitle": "Checked text",
+    "fiberPercent": "{percent}%"
+  },
+  "Fibers": {
+    "cotton": "Cotton",
+    "polyester": "Polyester",
+    "elastane": "Elastane",
+    "polyamide": "Polyamide (nylon)",
+    "acrylic": "Acrylic",
+    "viscose": "Viscose",
+    "modal": "Modal",
+    "lyocell": "Lyocell (Tencel)",
+    "wool": "Wool",
+    "linen": "Linen",
+    "silk": "Silk",
+    "cashmere": "Cashmere",
+    "polypropylene": "Polypropylene",
+    "other": "Other fibres"
+  },
+  "Certifications": {
+    "oeko-tex": "OEKO-TEX",
+    "gots": "GOTS",
+    "organic": "Organic"
+  },
+  "MyList": {
+    "title": "My watch list",
+    "intro": "Choose what you want to check for. Your list is stored only on this device.",
+    "activeCount": "{count, plural, =0 {No active items} one {# item active} other {# items active}}",
+    "presetsTitle": "Ready-made presets",
+    "enabled": "Active",
+    "toggleItem": "Check for {label}",
+    "severityLabel": "Severity",
+    "termsLabel": "Names searched",
+    "termsCount": "{count, plural, one {# name} other {# names}}",
+    "showTerms": "Show and edit names",
+    "removeTerm": "Remove {term}",
+    "addTermLabel": "Add a name",
+    "addTermPlaceholder": "e.g. bran",
+    "addTerm": "Add",
+    "noTerms": "No names added yet.",
+    "readGuide": "Read the guide",
+    "customTitle": "My own items",
+    "customIntro": "Add something that isn't in the presets. Separate synonyms with commas; we recommend adding both Turkish and English names.",
+    "customLabel": "Item name",
+    "customLabelPlaceholder": "e.g. Peanut",
+    "customTerms": "Names to search for",
+    "customTermsPlaceholder": "peanut, groundnut, yer fıstığı",
+    "customCategories": "Which products should it apply to?",
+    "customSeverity": "Severity",
+    "customAdd": "Add item",
+    "customDelete": "Delete {label}",
+    "customEmpty": "You haven't added any items of your own yet.",
+    "customInvalid": "A name, at least one search term and one category are required.",
+    "ecodeTitle": "Add an E-number",
+    "ecodeHint": "E 621, e621 and E-621 are all accepted.",
+    "ecodeLabel": "E-number",
+    "ecodeAdd": "Add E-number",
+    "ecodeInvalid": "Enter a valid E-number (e.g. E621).",
+    "ecodeAdded": "{code} was added to your list.",
+    "ecodeExists": "{code} is already in your list.",
+    "ecodeList": "Your E-numbers",
+    "backupTitle": "Back up and move",
+    "backupIntro": "Download your list as a JSON file and restore it on another device.",
+    "export": "Export as JSON",
+    "import": "Import from JSON file",
+    "importSuccess": "List imported.",
+    "importError": "The file couldn't be read or isn't a Label Lens list."
+  },
+  "Presets": {
+    "gluten": {
+      "label": "Gluten",
+      "note": "Wheat, barley, rye, oats and ingredients made from them such as malt, semolina and bulgur."
+    },
+    "high-iodine": {
+      "label": "High iodine",
+      "note": "Seaweed varieties and iodised salt."
+    },
+    "soy": {
+      "label": "Soy",
+      "note": "Soybeans, soy lecithin and soy derivatives."
+    },
+    "lactose": {
+      "label": "Lactose / milk",
+      "note": "Milk, milk powder, whey and lactose."
+    },
+    "additives-custom": {
+      "label": "My chosen additives",
+      "note": "The E-numbers you add below."
+    },
+    "paraben": {
+      "label": "Parabens",
+      "note": "A group of preservatives used in cosmetics and household products."
+    },
+    "phthalate": {
+      "label": "Phthalates",
+      "note": "A group of substances used as plasticisers and fragrance carriers."
+    },
+    "triclosan": {
+      "label": "Triclosan",
+      "note": "Triclosan and triclocarban."
+    },
+    "fragrance": {
+      "label": "Fragrance",
+      "note": "Ingredients listed as parfum, fragrance or aroma."
+    },
+    "synthetic-fibers": {
+      "label": "Synthetic fibres",
+      "note": "Fibres such as polyester, polyamide, acrylic and elastane."
+    },
+    "wool": {
+      "label": "Wool",
+      "note": "Wool, merino, cashmere and mohair."
+    },
+    "treated-fabric": {
+      "label": "Treated fabric",
+      "note": "Claims such as water repellent, stain resistant or non-iron."
+    }
+  },
+  "Guide": {
+    "title": "Guide",
+    "intro": "Short guides on which names the items on your watch list go by on labels, and where you might come across them.",
+    "updated": "Updated: {date}",
+    "readMore": "Read the guide",
+    "addToList": "Add this to my list",
+    "inList": "Active in your list",
+    "manageList": "Manage my list",
+    "disclaimer": "This guide is for information only and is not medical advice. Decide what to put on your list together with your doctor. Label information varies by manufacturer and country.",
+    "relatedTitle": "Other guides"
+  },
+  "About": {
+    "title": "About",
+    "intro": "Label Lens is a free web app that reads product labels against a watch list you define. No account is required.",
+    "sourcesTitle": "Data sources",
+    "sourcesBody": "Barcoded product information comes from open, community-built databases:",
+    "sourceFood": "Open Food Facts: food products",
+    "sourceBeauty": "Open Beauty Facts: cosmetics",
+    "sourceProducts": "Open Products Facts: household and other products",
+    "licenseTitle": "Licence",
+    "licenseBody": "The databases are available under the Open Database License (ODbL) and individual contents under the Database Contents License. Images are licensed under Creative Commons Attribution-ShareAlike. This app shows the data unchanged and links to the source on every product page.",
+    "privacyTitle": "Privacy",
+    "privacyBody": "No account, no sign-up, no ads or tracking cookies. Your watch list and history live only in your browser's local storage (localStorage). Label photos are processed on your device and never uploaded. A single cookie remembers your language choice.",
+    "disclaimerTitle": "Disclaimer",
+    "disclaimerBody": "This app does not give medical advice; decide on your list with your doctor. The data is community-sourced and may be incomplete or inaccurate.",
+    "howTitle": "How does matching work?",
+    "howBody": "Every item on your list is searched with its Turkish and English synonyms. A name has to match from the start of a word; endings are allowed (\"wheaten\" counts as wheat), while known exceptions such as \"maltodextrin\" are excluded. Items after phrases like \"may contain\" or \"içerebilir\" are marked as traces and shown at most as \"Caution\".",
+    "openSourceTitle": "Open source",
+    "openSourceBody": "The source code is publicly available.",
+    "repositoryLink": "GitHub repository",
+    "licenseLink": "Open Database License (ODbL) v1.0"
+  },
+  "Breadcrumbs": {
+    "label": "Breadcrumb",
+    "home": "Home"
+  },
+  "Metadata": {
+    "siteDescription": "A free app that scans food, cosmetics, household and clothing labels against your personal watch list. No account needed.",
+    "homeTitle": "Label Lens: Ingredient Detective",
+    "homeDescription": "Scan a barcode or photograph a label and instantly see whether gluten, lactose, parabens, synthetic fibres or anything else on your list is in it. No account, data stays on your device.",
+    "productTitle": "{name} ({brand}) ingredients & additives",
+    "productTitleNoBrand": "{name} ingredients & additives",
+    "productDescriptionFallback": "Ingredient list, allergens and additives of {name}. Check it against your own watch list.",
+    "productDescriptionPrefix": "Ingredients: {text}",
+    "productNotFoundTitle": "Product not found",
+    "guideTitle": "Label reading guide",
+    "guideDescription": "Gluten, soy, iodine, parabens, E-numbers and clothing labels: learn which names ingredients go by on labels.",
+    "aboutTitle": "About, data sources and privacy",
+    "aboutDescription": "Label Lens data sources, ODbL attribution, privacy approach and disclaimer.",
+    "scanTitle": "Scan barcode",
+    "scanDescription": "Scan a product barcode with your camera.",
+    "readLabelTitle": "Read label",
+    "readLabelDescription": "Photograph a label and check its text against your list.",
+    "myListTitle": "My watch list",
+    "myListDescription": "Manage the items you check for.",
+    "notFoundTitle": "Page not found"
+  },
+  "Manifest": {
+    "name": "Label Lens: Ingredient Detective",
+    "shortName": "Label Lens",
+    "description": "Scan product labels against your personal watch list."
+  },
+  "Og": {
+    "productKicker": "Ingredients",
+    "guideKicker": "Guide"
+  }
+}
