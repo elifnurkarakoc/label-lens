@@ -108,7 +108,7 @@
       "unknown": "Unknown",
       "empty-list": "Set up your list"
     },
-    "summary": "{count, plural, one {# match} other {# matches}} in your list: {terms}",
+    "summary": "{count, plural, one {# item} other {# items}} from your list found: {terms}",
     "noMatchDetail": "None of the {count, plural, one {# active item} other {# active items}} for this category were found.",
     "noMatchCaveat": "Data is community-sourced; check the label on the pack too.",
     "unknownDetail": "This product has no ingredient information. Photograph the label to check it against your list.",

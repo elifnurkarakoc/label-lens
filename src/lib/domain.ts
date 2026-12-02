@@ -22,7 +22,10 @@ export type MatchSource = 'ingredients' | 'tag' | 'traces';
 
 export type Match = {
   item: WatchItem;
+  /** Terms found in the ingredient text, as written there. */
   matchedTerms: string[];
+  /** Open Facts taxonomy tags that matched, e.g. `en:milk`. */
+  matchedTags: string[];
   source: MatchSource;
   effectiveSeverity: Severity;
 };

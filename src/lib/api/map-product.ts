@@ -8,6 +8,13 @@ function clean(value: string | null | undefined): string | null {
   return trimmed ? trimmed : null;
 }
 
+// Open Food Facts marks allergens as `_buğday_`; keep the word, drop the markers.
+const ALLERGEN_MARKUP = /_([^_]+)_/g;
+
+function stripAllergenMarkup(value: string | null): string | null {
+  return value ? value.replace(ALLERGEN_MARKUP, '$1') : value;
+}
+
 function localizedField(
   raw: OpenFactsProduct,
   field: 'product_name' | 'ingredients_text',
@@ -55,7 +62,7 @@ export function mapOpenFactsProduct(
     name: localizedField(raw, 'product_name', locale).value,
     brand: firstBrand(raw.brands),
     imageUrl: clean(raw.image_front_url),
-    ingredientsText: ingredients.value,
+    ingredientsText: stripAllergenMarkup(ingredients.value),
     ingredientsLanguage: ingredients.language,
     tags: {
       ingredients: tags(raw.ingredients_tags),

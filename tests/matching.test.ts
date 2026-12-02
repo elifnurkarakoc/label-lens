@@ -146,7 +146,7 @@ describe('tags and categories', () => {
   it('matches Open Food Facts taxonomy tags', () => {
     const item = watchItem({ terms: [], tags: ['en:gluten'] });
     const result = matchWatchList(foodInput('', { allergens: ['en:gluten'] }), [item]);
-    expect(result.matches[0]).toMatchObject({ source: 'tag', matchedTerms: ['gluten'] });
+    expect(result.matches[0]).toMatchObject({ source: 'tag', matchedTerms: [], matchedTags: ['en:gluten'] });
   });
 
   it('matches additive tags for E-numbers', () => {
@@ -216,5 +216,13 @@ describe('real product: 8695077010827 (Tam Buğday Unlu Ekmek)', () => {
     expect(result.matches[0]?.matchedTerms).toEqual(expect.arrayContaining(['buğday', 'gluten']));
     expect(result.highlights.every((highlight) => highlight.source === 'ingredients')).toBe(true);
     expect(computeVerdict({ activeItemCount: 1, hasContent: true, matches: result.matches })).toBe('avoid');
+  });
+});
+
+describe('matched terms and tags', () => {
+  it('keeps taxonomy tags out of the text terms', () => {
+    const lactose = enabledPreset('lactose');
+    const result = matchWatchList(foodInput('Tam buğday unu, tuz', { traces: ['en:milk'] }), [lactose]);
+    expect(result.matches[0]).toMatchObject({ source: 'traces', matchedTerms: [], matchedTags: ['en:milk'] });
   });
 });

@@ -22,8 +22,14 @@ type VerdictCardProps = {
   showPhotographCta?: boolean;
 };
 
-function summaryTerms(matches: Match[]): string {
-  const terms = Array.from(new Set(matches.flatMap((match) => match.matchedTerms)));
+/**
+ * Terms for the summary line: what was found in the ingredient text, or the
+ * item's own (localized) label when only a taxonomy tag such as `en:milk` matched.
+ */
+function summaryTerms(matches: Match[], itemLabel: (item: Match['item']) => string): string {
+  const terms = Array.from(
+    new Set(matches.flatMap((match) => (match.matchedTerms.length > 0 ? match.matchedTerms : [itemLabel(match.item)]))),
+  );
   const shown = terms.slice(0, MAX_SUMMARY_TERMS).join(', ');
   return terms.length > MAX_SUMMARY_TERMS ? `${shown}, …` : shown;
 }
@@ -65,11 +71,12 @@ function MatchList({ matches }: { matches: Match[] }) {
 
 function VerdictBody({ level, matches, activeItemCount, showPhotographCta }: Omit<VerdictCardProps, 'ready' | 'category'> & { category?: Category }) {
   const t = useTranslations('Verdict');
+  const itemLabel = useItemLabel();
 
   if (level === 'avoid' || level === 'caution') {
     return (
       <>
-        <p className="text-lg font-semibold">{t('summary', { count: matches.length, terms: summaryTerms(matches) })}</p>
+        <p className="text-lg font-semibold">{t('summary', { count: matches.length, terms: summaryTerms(matches, itemLabel) })}</p>
         <MatchList matches={matches} />
       </>
     );

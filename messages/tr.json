@@ -108,7 +108,7 @@
       "unknown": "Bilinmiyor",
       "empty-list": "Listeni oluştur"
     },
-    "summary": "Listende {count, plural, one {# eşleşme} other {# eşleşme}} var: {terms}",
+    "summary": "Listendeki {count, plural, one {# madde} other {# madde}} bulundu: {terms}",
     "noMatchDetail": "Bu kategorideki {count, plural, one {# etkin madde} other {# etkin madde}} içerikte bulunmadı.",
     "noMatchCaveat": "Veriler topluluk kaynaklıdır; ambalajdaki etiketi de kontrol et.",
     "unknownDetail": "Bu ürünün içerik bilgisi yok. Etiketi fotoğraflayıp listene göre kontrol edebilirsin.",

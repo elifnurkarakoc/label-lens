@@ -64,22 +64,20 @@ function strongestSource(evidence: ItemEvidence): MatchSource | null {
   return null;
 }
 
-export function tagToTerm(tag: string): string {
-  return tag.replace(/^[a-z]{2}:/, '').replace(/-/g, ' ');
-}
-
 function uniqueStrings(values: string[]): string[] {
   return Array.from(new Set(values));
 }
 
 function matchedTermsFor(evidence: ItemEvidence, source: MatchSource, text: string): string[] {
   const relevantOccurrences = evidence.occurrences.filter((occurrence) => source === 'traces' || !occurrence.traces);
-  const fromText = relevantOccurrences.map((occurrence) =>
-    text.slice(occurrence.start, occurrence.end).toLocaleLowerCase('tr'),
+  return uniqueStrings(
+    relevantOccurrences.map((occurrence) => text.slice(occurrence.start, occurrence.end).toLocaleLowerCase('tr')),
   );
-  const relevantTags = source === 'traces' ? evidence.traceTagHits : evidence.tagHits;
-  const fromTags = source === 'ingredients' ? [] : relevantTags.map(tagToTerm);
-  return uniqueStrings([...fromText, ...fromTags]);
+}
+
+function matchedTagsFor(evidence: ItemEvidence, source: MatchSource): string[] {
+  if (source === 'ingredients') return [];
+  return uniqueStrings(source === 'traces' ? evidence.traceTagHits : evidence.tagHits);
 }
 
 export function effectiveSeverityFor(source: MatchSource, severity: Severity): Severity {
@@ -92,6 +90,7 @@ function toMatch(evidence: ItemEvidence, text: string): Match | null {
   return {
     item: evidence.item,
     matchedTerms: matchedTermsFor(evidence, source, text),
+    matchedTags: matchedTagsFor(evidence, source),
     source,
     effectiveSeverity: effectiveSeverityFor(source, evidence.item.severity),
   };
