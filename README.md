@@ -6,7 +6,11 @@ A bilingual (Turkish / English) progressive web app that checks the ingredients 
 - No backend or database of our own: Next.js Server Components + ISR, and the Open Food Facts family of APIs.
 - Public pages are server-rendered and indexable; personal results are added on the client.
 
-> Screenshots: _add here_ — home (TR), product page with verdict card, My list, clothing label result, dark theme.
+## Screenshots
+
+| Home | Product verdict | My list | Clothing label | Dark theme |
+|---|---|---|---|---|
+| <img src=".github/screenshots/home-tr.png" width="180" alt="Home page in Turkish"> | <img src=".github/screenshots/product-verdict.png" width="180" alt="Product page with an avoid verdict for gluten"> | <img src=".github/screenshots/my-list.png" width="180" alt="My list with presets"> | <img src=".github/screenshots/clothing-label.png" width="180" alt="Clothing label fibre breakdown"> | <img src=".github/screenshots/dark-theme.png" width="180" alt="Product page in dark theme"> |
 
 ## Tech stack
 
