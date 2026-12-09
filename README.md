@@ -150,7 +150,7 @@ Implemented in `src/lib/matching` as pure functions, fully covered by tests.
 - Localized manifests at `/manifests/tr` and `/manifests/en` with any-purpose and maskable icons.
 - `public/sw.js` precaches the `/tr` and `/en` shells together with the static chunks they reference, serves `/_next/static` cache-first and navigations network-first, falling back to the cached page or the locale shell when offline. It only registers in production builds.
 
-## Assumptions (Varsayımlar)
+## Assumptions
 
 Decisions made where the specification was silent:
 
@@ -174,7 +174,7 @@ Decisions made where the specification was silent:
 18. **Product names keep their original casing** on product pages, since their language is unknown and CSS uppercasing would apply Turkish dotted-İ rules to English names.
 19. **`NEXT_PUBLIC_SITE_URL` default** is `https://label-lens-ai.netlify.app`, the production Netlify site.
 
-## To do (Yapılacaklar)
+## To do
 
 - [ ] **Content review:** the six guides in `src/content/guides/{tr,en}` are first drafts written by the agent and must be reviewed by the project owner before launch.
 - [ ] Add the site to **Google Search Console** and submit `https://<domain>/sitemap.xml`.
