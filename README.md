@@ -51,7 +51,7 @@ npm run dev            # http://localhost:3000 → redirects to /tr or /en
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `NEXT_PUBLIC_SITE_URL` | `https://label-lens.netlify.app` | Canonical origin. Every absolute URL (canonical, hreflang, sitemap, Open Graph, JSON-LD) is derived from it. |
+| `NEXT_PUBLIC_SITE_URL` | `https://label-lens-ai.netlify.app` | Canonical origin. Every absolute URL (canonical, hreflang, sitemap, Open Graph, JSON-LD) is derived from it. |
 
 ### Testing the camera on a phone
 
@@ -172,7 +172,7 @@ Decisions made where the specification was silent:
 16. **Time zone** for date formatting is fixed to `Europe/Istanbul` for deterministic output.
 17. **Theme** follows `prefers-color-scheme` by default; the header button cycles system → light → dark and the choice is stored in `localStorage`.
 18. **Product names keep their original casing** on product pages, since their language is unknown and CSS uppercasing would apply Turkish dotted-İ rules to English names.
-19. **`NEXT_PUBLIC_SITE_URL` default** is `https://label-lens.netlify.app`, as stated in the spec.
+19. **`NEXT_PUBLIC_SITE_URL` default** is `https://label-lens-ai.netlify.app`, the production Netlify site.
 
 ## To do (Yapılacaklar)
 
