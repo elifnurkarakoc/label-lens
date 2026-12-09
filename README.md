@@ -63,8 +63,8 @@ Browsers only expose the camera over HTTPS (or `localhost`). Two options:
 ## Deploying to Netlify
 
 1. Create a new site from the Git repository.
-2. Netlify reads `netlify.toml`: build command `npm run build`, publish directory `.next`, Node 22 and the `@netlify/plugin-nextjs` plugin.
-3. Set `NEXT_PUBLIC_SITE_URL` in **Site configuration → Environment variables** to the production URL.
+2. Netlify reads `netlify.toml`: publish directory `.next`, Node 22 and the `@netlify/plugin-nextjs` plugin. The build command runs lint, typecheck and tests before `npm run build`, so a failing check fails the deploy and the previous version stays live.
+3. Optional: set `NEXT_PUBLIC_SITE_URL` in **Site configuration → Environment variables**. The default already matches the production URL (`https://label-lens-ai.netlify.app`), so this is only needed for a custom domain.
 4. Deploy. ISR pages (product pages) and the locale proxy run as Netlify Functions / Edge Functions automatically.
 
 ## Architecture
