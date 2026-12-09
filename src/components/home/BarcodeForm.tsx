@@ -2,7 +2,7 @@
 
 import { useId, useState, type FormEvent } from 'react';
 import { useTranslations } from 'next-intl';
-import { useRouter } from '@/i18n/navigation';
+import { Link, useRouter } from '@/i18n/navigation';
 import { cleanBarcodeInput, isValidBarcode } from '@/lib/parsing/barcode';
 import { buttonClass, inputClass } from '@/components/ui/styles';
 
@@ -57,9 +57,16 @@ export function BarcodeForm({ initialValue = '', autoFocus = false }: { initialV
         {t('hint')}
       </p>
       {invalid && (
-        <p id={errorId} role="alert" className="text-sm font-semibold text-avoid-fg">
-          {t('invalid')}
-        </p>
+        <>
+          <p id={errorId} role="alert" className="text-sm font-semibold text-avoid-fg">
+            {t('invalid')}
+          </p>
+          <p className="text-sm">
+            <Link href="/read-label" className="font-semibold underline underline-offset-2">
+              {t('readLabelFallback')}
+            </Link>
+          </p>
+        </>
       )}
     </form>
   );

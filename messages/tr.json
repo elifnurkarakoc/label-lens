@@ -87,7 +87,8 @@
     "placeholder": "ör. 8690504020011",
     "hint": "EAN-13, EAN-8 veya UPC-A",
     "submit": "Ara",
-    "invalid": "Bu barkod geçerli görünmüyor. Rakamları ve kontrol hanesini kontrol et."
+    "invalid": "Bu barkod geçerli görünmüyor. Rakamları ve kontrol hanesini kontrol et.",
+    "readLabelFallback": "Ürün barkodu değil mi? Etiketi fotoğrafla"
   },
   "History": {
     "title": "Son bakılanlar",
@@ -166,6 +167,7 @@
   "ProductNotFound": {
     "invalidTitle": "Geçersiz barkod",
     "invalidBody": "{barcode} geçerli bir EAN-13, EAN-8 veya UPC-A barkodu değil. Numarayı kontrol edip tekrar dene.",
+    "invalidHint": "Bazı ürünlerde, özellikle kozmetikte, ürün barkodu yerine firmaya özel bir kod bulunur. Bu kodlar aranamaz, ama içindekiler bölümünü fotoğraflayarak listene göre kontrol edebilirsin.",
     "notFoundTitle": "Ürün bulunamadı",
     "notFoundBody": "{barcode} barkodlu ürün Open Food Facts, Open Beauty Facts ve Open Products Facts'te kayıtlı değil.",
     "photographCta": "Etiketi fotoğrafla",

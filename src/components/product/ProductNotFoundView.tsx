@@ -42,8 +42,17 @@ export function ProductNotFoundView({ barcode }: { barcode: string }) {
           </div>
         </div>
       ) : (
-        <div className="label-card p-4">
-          <BarcodeForm initialValue={barcode} autoFocus />
+        <div className="space-y-4">
+          <div className="label-card p-4">
+            <BarcodeForm initialValue={barcode} autoFocus />
+          </div>
+          <div className="label-card space-y-2 p-4">
+            <p>{t('ProductNotFound.invalidHint')}</p>
+            <Link href="/read-label" className={buttonClass('primary', 'lg', 'w-full')}>
+              <CameraIcon size={22} />
+              {t('ProductNotFound.photographCta')}
+            </Link>
+          </div>
         </div>
       )}
     </section>

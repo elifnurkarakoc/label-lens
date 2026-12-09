@@ -87,7 +87,8 @@
     "placeholder": "e.g. 3017620422003",
     "hint": "EAN-13, EAN-8 or UPC-A",
     "submit": "Look up",
-    "invalid": "This barcode doesn't look valid. Check the digits and the check digit."
+    "invalid": "This barcode doesn't look valid. Check the digits and the check digit.",
+    "readLabelFallback": "Not a product barcode? Photograph the label instead"
   },
   "History": {
     "title": "Recently checked",
@@ -166,6 +167,7 @@
   "ProductNotFound": {
     "invalidTitle": "Invalid barcode",
     "invalidBody": "{barcode} is not a valid EAN-13, EAN-8 or UPC-A barcode. Check the number and try again.",
+    "invalidHint": "Some products, especially cosmetics, carry an internal code instead of a product barcode. Those can't be looked up, but you can photograph the ingredients panel to check it against your list.",
     "notFoundTitle": "Product not found",
     "notFoundBody": "The product with barcode {barcode} isn't listed on Open Food Facts, Open Beauty Facts or Open Products Facts.",
     "photographCta": "Photograph the label",
