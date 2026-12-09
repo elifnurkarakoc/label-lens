@@ -357,10 +357,12 @@
     "intro": "Short guides on which names the items on your watch list go by on labels, and where you might come across them.",
     "updated": "Updated: {date}",
     "readMore": "Read the guide",
-    "addToList": "Add this to my list",
-    "inList": "Active in your list",
+    "addToList": "Add the {preset} preset to my list",
+    "inList": "The {preset} preset is active in your list",
     "manageList": "Manage my list",
-    "disclaimer": "This guide is for information only and is not medical advice. Decide what to put on your list together with your doctor. Label information varies by manufacturer and country.",
+    "disclaimerNotMedical": "This guide is for information only and is not medical advice.",
+    "disclaimerDoctor": "Decide what to put on your list together with your doctor.",
+    "disclaimerLabelsVary": "Label information varies by manufacturer and country.",
     "relatedTitle": "Other guides"
   },
   "About": {

@@ -354,13 +354,15 @@
   },
   "Guide": {
     "title": "Rehber",
-    "intro": "Dikkat listendeki maddelerin etiketlerde hangi adlarla geçtiğini ve hangi ürünlerde karşına çıkabileceğini anlatan kısa rehberler.",
+    "intro": "Listendeki maddelerin etiketlerde hangi adlarla geçtiğini ve hangi ürünlerde karşına çıkabileceğini anlatan kısa rehberler.",
     "updated": "Güncelleme: {date}",
     "readMore": "Rehberi oku",
-    "addToList": "Bu maddeyi listeme ekle",
-    "inList": "Listende etkin",
+    "addToList": "{preset} şablonunu listeme ekle",
+    "inList": "{preset} şablonu listende etkin",
     "manageList": "Listemi yönet",
-    "disclaimer": "Bu rehber bilgilendirme amaçlıdır ve tıbbi tavsiye değildir. Neyi listene ekleyeceğini doktorunla birlikte belirle. Etiket bilgileri üreticiye ve ülkeye göre değişebilir.",
+    "disclaimerNotMedical": "Bu rehber bilgilendirme amaçlıdır ve tıbbi tavsiye değildir.",
+    "disclaimerDoctor": "Neyi listene ekleyeceğini doktorunla birlikte belirle.",
+    "disclaimerLabelsVary": "Etiket bilgileri üreticiye ve ülkeye göre değişebilir.",
     "relatedTitle": "Diğer rehberler"
   },
   "About": {

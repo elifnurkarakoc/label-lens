@@ -62,6 +62,13 @@ export default async function GuideDetailPage({ params }: PageProps) {
   const path = localizedPath(locale, guideHrefs(entry)[locale]);
   const others = await Promise.all(guides.filter((other) => other.id !== entry.id).map((other) => loadGuide(other, locale)));
   const { Content, frontmatter } = guide;
+  const disclaimer = [
+    t('Guide.disclaimerNotMedical'),
+    entry.hideDoctorAdvice ? null : t('Guide.disclaimerDoctor'),
+    t('Guide.disclaimerLabelsVary'),
+  ]
+    .filter(Boolean)
+    .join(' ');
 
   return (
     <article>
@@ -101,7 +108,7 @@ export default async function GuideDetailPage({ params }: PageProps) {
       </div>
 
       <aside className="mt-8 rounded-[var(--radius-label)] border-2 border-dashed border-rule p-4 text-sm">
-        <p>{t('Guide.disclaimer')}</p>
+        <p>{disclaimer}</p>
       </aside>
 
       <section aria-labelledby="related-heading" className="rule-thick mt-8 pt-3">

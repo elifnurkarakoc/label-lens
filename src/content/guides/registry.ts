@@ -6,6 +6,7 @@ export type GuideEntry = {
   slugs: Record<Locale, string>;
   presetId?: string;
   categories: Category[];
+  hideDoctorAdvice?: boolean;
 };
 
 export const guides: GuideEntry[] = [
@@ -43,6 +44,7 @@ export const guides: GuideEntry[] = [
     slugs: { tr: 'kiyafet-etiketi-nasil-okunur', en: 'how-to-read-clothing-labels' },
     presetId: 'synthetic-fibers',
     categories: ['clothing'],
+    hideDoctorAdvice: true,
   },
 ];
 
