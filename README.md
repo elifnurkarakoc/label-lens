@@ -179,7 +179,7 @@ Decisions made where the specification was silent:
 - [ ] **Content review:** the six guides in `src/content/guides/{tr,en}` are first drafts written by the agent and must be reviewed by the project owner before launch.
 - [ ] Add the site to **Google Search Console** and submit `https://<domain>/sitemap.xml`.
 - [ ] If a custom domain is connected, update **`NEXT_PUBLIC_SITE_URL`** in Netlify and redeploy.
-- [ ] Add screenshots to this README.
+- [x] Add screenshots to this README.
 
 ## Data and licence
 
